@@ -6,15 +6,16 @@
 *- 🌱 Actualmente estoy aprendiendo:* 
 
       1. Java 
-      2. Python 
+      2. Python
+      3. C#
       3. Typescript
       4. Kotlin 
       5. React 
-      6. Postgres
+      6. DataBase
   
 *- 🤔 Estoy buscando ayuda con:* `mas aprendizaje y proyectos guia`
 
-*- 💬 Pregúntame sobre:* `Java, Python, Typescript, Kotlin, React y Prisma`
+*- 💬 Pregúntame sobre:* `Java, Python, Typescript, Kotlin, React y DB`
 
 *- 📫 Cómo contactarme:* `correo electrónico` `whatsapp`
 
