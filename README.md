@@ -9,10 +9,10 @@
       2. Python
       3. C++
       4. C#
-      3. Typescript
-      4. Kotlin 
-      5. React 
-      6. DataBase
+      5. Typescript
+      6. Kotlin 
+      7. React 
+      8. DataBase
   
 *- 🤔 Estoy buscando ayuda con:* `mas aprendizaje y proyectos guia`
 
