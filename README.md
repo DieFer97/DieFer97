@@ -1,7 +1,7 @@
 # About me 🤙🏼
 
 
-*- 🔭 Actualmente estoy:* `estudiando en SENATI`
+*- 🔭 Actualmente :* `recien egresado, en busqueda de trabajo`
 
 *- 🌱 Actualmente estoy aprendiendo:* 
 
