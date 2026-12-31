@@ -1,20 +1,20 @@
 # About me 🤙🏼
 
 
-*- 🔭 Actualmente :* `recien egresado, en busqueda de trabajo`
+*- 🔭 Actualmente :* `Ingeniero de Software con 2+ años de experiencia`
 
 *- 🌱 Actualmente estoy aprendiendo:* 
 
       1. Java 
       2. Python
-      3. C++
+      3. Astro
       4. C#
       5. Typescript
       6. Kotlin 
       7. React 
-      8. DataBase
+      8. NodeJS
   
-*- 🤔 Estoy buscando ayuda con:* `mas aprendizaje y proyectos guia`
+*- 🤔 Estoy buscando ayuda con:* `mas aprendizaje y proyectos`
 
 *- 💬 Pregúntame sobre:* `Java, Python, Typescript, Kotlin, React y DB`
 
