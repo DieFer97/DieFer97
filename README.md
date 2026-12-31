@@ -13,6 +13,8 @@
       6. Kotlin 
       7. React 
       8. NodeJS
+      9. JavaScript
+      10. PHP
   
 *- 🤔 Estoy buscando ayuda con:* `mas aprendizaje y proyectos`
 
